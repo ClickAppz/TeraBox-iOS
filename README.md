@@ -1,18 +1,18 @@
 # TeraBox for iOS: Free 1TB (1024GB) Cloud Storage Space
 
-TeraBox offers 1 TB of free cloud storage and online file transfer. Here is the TeraBox Pro project to install TeraBox for iOS 17.5 – iOS 15 on your iPhone and iPad!
+TeraBox offers 1 TB of free cloud storage and online file transfer. Here is the TeraBox Pro project to install TeraBox for iOS 26 – iOS 15 on your iPhone and iPad!
 
 <p align="center">
-  <a href="https://iospack.com/apps/download-itweaked-store/">
+  <a href="https://iwixer.com/itweaked-apps-library/">
     <img src="https://github.com/ClickAppz/TeraBox-iOS/assets/174243168/f4706d9b-1145-4eef-96bf-bce672c4fdf6" alt="TeraBox iOS Download" width="600">
   </a>
 </p>
 
-## Download TeraBox for iOS 17.5 - iOS 15 on iPhone and iPad
+## Download TeraBox for iOS 26 - iOS 15 on iPhone and iPad
 
 You can download TeraBox for iOS on your iPhone and iPad. The TeraBox Pro app file is available via the iTweaked Store, allowing you to enjoy premium features.
 
-[Download TeraBox for iOS](https://iospack.com/apps/download-itweaked-store/)
+[Download TeraBox for iOS](https://iwixer.com/itweaked-apps-library/)
 
 ## Key Features of TeraBox
 
@@ -84,15 +84,18 @@ TeraBox SDK provides error handling mechanisms. Make sure to handle errors appro
 # TeraBox Compatibility
 
 ## TeraBox Compatible iOS Versions
+- TeraBox app is fully compatible with all iOS 26 versions, including iOS 26.0, 26.1, 26.2, and 26.2.1.
+
+- The TeraBox app supports all iOS 18 versions, including iOS 18.0, iOS 18.1, iOS 18.2, iOS 18.3, iOS 18.4, iOS 18.5, iOS 18.6, and iOS 18.7.
 
 `TeraBox app supports iOS versions`: iOS 17.6, iOS 17.5.1, iOS 17.5, iOS 17.4.1, iOS 17.4, iOS 17.3.1, iOS 17.3, iOS 17.2.1, iOS 17.2, iOS 17.1.2, iOS 17.1.1, iOS 17.1, iOS 17.0.3, iOS 17.0.2, iOS 17.0.1, iOS 17.0, iOS 16.7.5, iOS 16.7.4, iOS 16.7.3, iOS 16.7.2, iOS 16.7.1, iOS 16.7, iOS 16.6.1, iOS 16.6, iOS 16.5.1, iOS 16.5, iOS 16.4.1, iOS 16.4, iOS 16.3.1, iOS 16.3, iOS 16.2, iOS 16.1.2, iOS 16.1.1, iOS 16.1, iOS 16.0.3, iOS 16.0.2, and iOS 16.0.1. Additionally, it is compatible with all other iOS versions.
 
 ## TeraBox Compatible Device Models
 
 ### TeraBox for iPhone
-TeraBox works with iPhones running iOS 10 and above. From the iPhone 5 to the latest iPhone 15 Pro Max, you can seamlessly integrate TeraBox into your iOS ecosystem.
+TeraBox works with iPhones running iOS 10 and above. From the iPhone 5 to the latest iPhone 17 Pro Max, you can seamlessly integrate TeraBox into your iOS ecosystem.
 
-`Compatible iPhone models include`: iPhone 15 Pro Max, iPhone 15 Pro, iPhone 15 Plus, iPhone 15, iPhone 14 Pro Max, iPhone 14 Pro, iPhone 14 Plus, iPhone 14, iPhone 13 Pro Max, iPhone 13 Pro, iPhone 13 Mini, iPhone 13, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 12 Mini, iPhone 12, iPhone 11 Pro Max, iPhone 11 Pro, iPhone 11, iPhone XS Max, iPhone XS, iPhone XR, iPhone X.
+`Compatible iPhone models include`: iPhone 17, iPhone Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 15 Pro Max, iPhone 15 Pro, iPhone 15 Plus, iPhone 15, iPhone 14 Pro Max, iPhone 14 Pro, iPhone 14 Plus, iPhone 14, iPhone 13 Pro Max, iPhone 13 Pro, iPhone 13 Mini, iPhone 13, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 12 Mini, iPhone 12, iPhone 11 Pro Max, iPhone 11 Pro, iPhone 11, iPhone XS Max, iPhone XS, iPhone XR, iPhone X.
 
 ### TeraBox for iPad
 Whether you have an iPad Pro, iPad Air, or iPad mini, TeraBox supports iPadOS (formerly known as iOS) versions from 9 to 17. From the vintage iPad Air (gen 1) to the latest iPad Pro 12.9" (gen 6), your files are accessible across all iPad models.
